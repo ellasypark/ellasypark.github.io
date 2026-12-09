@@ -228,6 +228,11 @@ p{margin:0 0 16px}h1,h2,h3{line-height:1.2;margin:0 0 14px;color:var(--text)}h1{
   margin: 0;
   font-size: 14px;
 }
+.experience-heading .entry-advisor {
+  grid-column: 1;
+  grid-row: 3;
+  margin: 0;
+}
 .experience-location { grid-column: 2; grid-row: 2; }
 .experience-date, .experience-location {
   color: var(--muted);
